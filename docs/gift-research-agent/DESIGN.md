@@ -1,6 +1,6 @@
 # Gift Research Agent — Requirements & Architecture
 
-**Status:** Draft v1 · July 2026
+**Status:** Draft v2 · July 2026 — current target is the simplified demo cut in [DEMO.md](./DEMO.md); this doc remains the full-product reference.
 **One-liner:** An agent that researches a gift recipient's social-media presence (who they follow, what they engage with) to infer their tastes, then recommends purchasable gifts within a price range, with live product links.
 
 ---
